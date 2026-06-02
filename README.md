@@ -18,7 +18,7 @@
 - CSS3 (`@keyframes`, градієнти, glassmorphism)
 
 ## Демо
-👉 [GitHub Pages](https://USERNAME.github.io/svg-shapes/)
+👉 [GitHub Pages](https://SerhiikoLypka.github.io/svg-shapes/)
 
 ## Структура
 ```
